@@ -1,0 +1,11 @@
+== Parallel Parsing
+
+* Commonmark Spec suggests a two-phase strategy: Block parsing and Inline parsing.
+Inlines of every block can be parsed in parallel.
+* None of the the studied Haskell parsers seem to use parallelism.
+
+== Extensibility
+
+Some ideas:
+
+* https://xoofx.com/blog/2016/06/13/implementing-a-markdown-processor-for-dotnet/
