@@ -1,0 +1,9 @@
+== Asciidoctor UI macros
+
+When the `:experimental:` attribute is set, Asciidoctor recognizes:
+
+* A macro for creating keyboard shortcuts using the syntax kbd:[key(+key)*].
+* A similar `menu` macro for menu selections.
+* A similar `btn` macro for UI buttons.
+
+See https://asciidoctor.org/docs/user-manual/#user-interface-macros.
