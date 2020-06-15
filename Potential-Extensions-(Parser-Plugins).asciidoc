@@ -65,8 +65,7 @@ AsciiDoc Python requires attribute names to be Basic Latin.
 .No commas between attributes syntax.
 ====
 [source, asciidoc]
-\----
-
+----
 ["horizontal" role="green"]
 property 1:: does stuff
 property 2:: does different stuff
@@ -110,7 +109,7 @@ stem:[sqrt(4) = 2]
 
 Water (stem:[H_2O]) is a critical component.
 ----
-ifndef::-github[Result (first line): stem:[sqrt(4) = 2].]
+ifndef::env-github[Result (first line): stem:[sqrt(4) = 2].]
 ====
 
 AsciiDoc Python has different syntax for mathematical formulas an LaTeX integration: https://asciidoctor.org/docs/user-manual/#mathematical-expressions.
@@ -131,7 +130,7 @@ When the `experimental` attribute is set in the document header, Asciidoctor rec
 ----
 Use kbd:[F11] to Toggle fullscreen.
 ----
-ifndef::-github[Result: kbd:[F11]]
+Result: kbd:[F11]
 ====
 --
 +
@@ -177,7 +176,7 @@ See https://asciidoctor.org/docs/user-manual/#inline-icons.
 
 icon:tags[role="blue"] ruby, asciidoctor
 ----
-ifndef::-github[icon:tags[role="blue"] ruby, asciidoctor]
+ifndef::env-github[icon:tags[role="blue"] ruby, asciidoctor]
 ====
 
 ==== Callout Targets
