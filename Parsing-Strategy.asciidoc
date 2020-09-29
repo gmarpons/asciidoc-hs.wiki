@@ -7,6 +7,69 @@ Inlines of every block can be parsed in parallel.
 * None of the the studied Haskell parsers seem to use parallelism.
 * The same design could support incremental parsing (useful for live preview).
 
+== Block Parsing
+
+Block parsing can be done line by line: no block can cross line boundaries.
+So, it is sensible to consider every line a token.
+
+.Places where include directives and attributes are expanded/resolved
+[%header]
+|===
+| | Include | Attribute
+| Comment block | No | No
+| Regular paragraph | Yes | No
+| Passthrough delimited block | Yes | No
+| Verbatim delimited block | Yes | No
+| Normal delimited block | Yes | Yes (1)
+|===
+
+(1) See `asciidoctor-bug-002.adoc`.
+
+Pre-processor directives are not really pre-processable, their expansion is
+deeply entangled with parsing.
+
+Dependencies are circular between include expansion, attribute resolution and
+block parsing:
+
+. A line `+:key: value+` is considered an attribute entry only in some places
+(see table above), so parsing affects attribute resolution.
+. Attribute value affects include expansion:
++
+====
+`+include::{some_variable}.adoc[]+`
+====
+. Include expansion affects both attribute resolution and parsing.
+** An include file can left open any number of delimited blocks or other
+constructions, thus affecting subsequent parsing, or the context in which a
+line `+:key: value+` is parsed.
+** New attributes can be defined in includes.
+
+Even comment strip-out cannot easily being done as a pre-process: an include
+file can left open a comment block, affecting lines external to the file.
+
+I see two simple ways to do block parsing with pre-processor directives. Both of
+them combine parsing, attribute resolution and pre-processor directive expansion
+in one single pass (inline parsing can still be implemented as a different
+pass). Also, both of them require the `Parser` type to use `IO` as the base
+monad.
+
+. Use a parsing library that supports incremental parsing, as `attoparsec`.
+Interrupt parsing when an include directive is found.
+Take the continuation of the partial parsing and pass the included file to it.
+Get another continuation in return and pass it the lines following the include.
+It's probably the most elegant solution.
+. Use Parsec's `getInput`/`setInput` functions.
+This is what it is currently implemented.
+
+A division in phases seems to complicate things.
+
+*So, we use one pass to parse blocks, but it works at two different levels: it
+takes input and check properties line by line, and then the parser groups some
+of those lines into blocks*.
+
+There is another -- offline -- pass for inlines, and another for
+meta-information (collect block attributes, block titles, anchors, etc).
+
 == Extensibility
 
 === Ideas from https://xoofx.com/blog/2016/06/13/implementing-a-markdown-processor-for-dotnet/[Markdig (Commonmark, C#)]
