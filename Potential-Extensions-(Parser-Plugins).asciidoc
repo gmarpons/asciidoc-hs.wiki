@@ -49,10 +49,10 @@ See https://asciidoctor.org/docs/user-manual/#changed-syntax for a complete list
 * Asciidoctor supports markdown-style blockquotes as well as a shorthand for a blockquote paragraph.
 * Asciidoctor supports markdown-style headings (section titles).
 
-=== Differences in Attribute Lists
+=== Differences in Attributes and Attribute Lists
 
 * Asciidoctor adds the type attribute on ordered lists to provide hint for numbering style when stylesheet is absent (such as in embedded mode).
-* Asciidoctor recognizes opts as an alias for the options attribute.
+* Asciidoctor recognizes `opts` as an alias for the `options` attribute.
 * Asciidoctor introduces the `hardbreaks` attribute, which inserts a line break character after each line of wrapped text.
 * Asciidoctor parses attributes in link macros if an equal sign is found after a comma.
 * Asciidoctor >= 1.5.7 allows attribute names to contain any word character as defined by Unicode.
@@ -385,3 +385,13 @@ Have a specific special syntax, like:
   Pass an [:type]#std::string# object to the [:function]#setName# function.
 ----
 --
+
+* Idea taken from a chanel in the Write the Docs Slack space:
++
+--
+[quote]
+Is there a way to stop Asciidoc from substituting “\...” for the single ellipsis character (\&#8230;)?We never want it to make this substitution.
+--
++
+There is a way: backslash escaping.
+But we could make a customization option to decide what substitutions are applied.
