@@ -3,19 +3,19 @@
 .AsciiDoc grammar for inlines
 [%autowidth, frame=none, grid=none]
 |===
-| ⟨ 𝐢𝐧𝐥𝐢𝐧𝐞𝐬 ⟩ | _I_ | -> |  _F_{nbsp} _N~u~_^★^
-| ⟨ 𝐮𝐧𝐜𝐨𝐧𝐬𝐭𝐫𝐚𝐢𝐧𝐞𝐝 ⟩~m~ | _U_ | -> |  _L_^{nbsp}❓^ _ϕ_{nbsp} m~◃~{nbsp} ( _G_ _Y_^*{nbsp}?*^ ｜ _F_ ){nbsp} _N~u~_^★^ m~▹~
-| ⟨ 𝐜𝐨𝐧𝐬𝐭𝐫𝐚𝐢𝐧𝐞𝐝 ⟩~m~ | _C_ | -> | _L_^{nbsp}❓^ _φ_{nbsp} m~◃~{nbsp} _F_{nbsp} _N~c~_^★^ _ω_{nbsp} m~▹~
+| ⟨ 𝐢𝐧𝐥𝐢𝐧𝐞𝐬 ⟩ | _I_ | -> |  _F_{nbsp} _N~u~_^*⋆*^
+| ⟨ 𝐮𝐧𝐜𝐨𝐧𝐬𝐭𝐫𝐚𝐢𝐧𝐞𝐝 ⟩~m~ | _U_ | -> |  _L_^*？*^ _ϕ_{nbsp} m~◃~{nbsp} （ _G_ _Y_^*？*^ ｜ _F_ ） _N~u~_^*⋆*^ m~▹~
+| ⟨ 𝐜𝐨𝐧𝐬𝐭𝐫𝐚𝐢𝐧𝐞𝐝 ⟩~m~ | _C_ | -> | _L_^*？*^ _φ_{nbsp} m~◃~{nbsp} _F_{nbsp} _N~c~_^*⋆*^ _ω_{nbsp} m~▹~
 | ⟨ 𝐟𝐢𝐫𝐬𝐭 ⟩ | _F_ | -> | _A_ ｜ _π_{nbsp} _X_
-| ⟨ 𝐧𝐞𝐱𝐭~_c_~ ⟩ | _N_~_c_~ | -> | _G_{nbsp} _Y_ ｜ _μ_{nbsp} ( _U_ ｜ _O_ ){nbsp} ( _A_ ｜ _μ_{nbsp}  _X_ )^{nbsp}❓^
-| ⟨ 𝐧𝐞𝐱𝐭~_u_~ ⟩ | _N_~_u_~ | -> |  _G_{nbsp} _Y_^{nbsp}❓^ ｜ _σ_{nbsp} ( _U_ ｜ _O_ ){nbsp} ( _A_ ｜ _μ_{nbsp}  _X_ )^{nbsp}❓^
-| ⟨ 𝐱 ⟩ | _X_ | -> | _U_{nbsp} ( _A_ ｜ _μ_{nbsp} _X_ )^{nbsp}❓^ ｜ _C_{nbsp} ( Y ｜ _μ_{nbsp} _X_ )^{nbsp}❓^ ｜ _O_{nbsp} ( _A_ ｜ _μ_{nbsp} _X_ )^{nbsp}❓^
+| ⟨ 𝐧𝐞𝐱𝐭~_c_~ ⟩ | _N_~_c_~ | -> | _G_{nbsp} _Y_ ｜ _μ_{nbsp} （ _U_ ｜ _O_ ） （ _A_ ｜ _μ_{nbsp}  _X_ ）^*？*^
+| ⟨ 𝐧𝐞𝐱𝐭~_u_~ ⟩ | _N_~_u_~ | -> |  _G_{nbsp} _Y_^*？*^ ｜ _σ_{nbsp} （ _U_ ｜ _O_ ） （ _A_ ｜ _μ_{nbsp}  _X_ ）^*？*^
+| ⟨ 𝐱 ⟩ | _X_ | -> | _U_{nbsp} （ _A_ ｜ _μ_{nbsp} _X_ ）^*？*^ ｜ _C_{nbsp} （ _Y_ ｜ _μ_{nbsp} _X_ ）^*？*^ ｜ _O_{nbsp} （ _A_ ｜ _μ_{nbsp} _X_ ）^*？*^
 | ⟨ 𝐲 ⟩ | _Y_ | -> | _A_ ｜ _σ_{nbsp} _X_
-| ⟨ 𝐠𝐚𝐩 ⟩ | _G_ | -> | ( _S_ ｜ _N_ )^{nbsp}➕^
+| ⟨ 𝐠𝐚𝐩 ⟩ | _G_ | -> | （ _S_ ｜ _N_ ）^{nbsp}➕^
 // | ⟨ 𝐞𝐬𝐜𝐚𝐩𝐞𝐝 ⟩ | _E_ | -> |
 | ⟨ 𝐚𝐭𝐭𝐫𝐢𝐛𝐮𝐭𝐞-𝐥𝐢𝐬𝐭 ⟩ | _L_ | -> | '`{blank}``[``{blank}`' ⋯ '`{blank}``]``{blank}`'
 | ⟨ 𝐧𝐞𝐰𝐥𝐢𝐧𝐞 ⟩ | _N_ | -> | `CR` \| `CR` `LF` \| `LF`
 | ⟨ 𝐚𝐥𝐩𝐡𝐚𝐧𝐮𝐦 ⟩ | _A_ | = | Longest sequence of ｛ c ｜ isAlphaNum c ｝
 | ⟨ 𝐬𝐩𝐚𝐜𝐞 ⟩ | _S_ | = | Longest sequence of ｛ c ｜ isSpace c{nbsp} AND c{nbsp} ≠ `CR`{nbsp} AND c{nbsp} ≠ `LF` ｝
-| ⟨ 𝐨𝐭𝐡𝐞𝐫 ⟩ | _O_ | = | ｛ c ｜ NOT{nbsp} (isSpace c OR isAlphaNum c) ｝
+| ⟨ 𝐨𝐭𝐡𝐞𝐫 ⟩ | _O_ | = | ｛ c ｜ NOT{nbsp} （isSpace c OR isAlphaNum c） ｝
 |===
