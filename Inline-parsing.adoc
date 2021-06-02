@@ -1,0 +1,13 @@
+== Grammar
+
+.AsciiDoc grammar for inlines
+[%autowidth, frame=none, grid=none]
+|===
+| ⟨ 𝐢𝐧𝐥𝐢𝐧𝐞𝐬 ⟩ | _I_ | -> |  _F {nbsp}N~u~^★^_
+| ⟨ 𝐮𝐧𝐜𝐨𝐧𝐬𝐭𝐫𝐚𝐢𝐧𝐞𝐝 ⟩~m~ | _U_ | -> |  _P^*{nbsp}?*^ [.gray]#φ#_ {nbsp}m~◃~ {nbsp}( _G Y^*{nbsp}?*^_ \|{nbsp} _F_ ){nbsp} m~▹~
+|===
+
+=== Notes
+
+1. We use the _P_ from "`parameters`".
+
