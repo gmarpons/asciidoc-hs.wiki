@@ -7,7 +7,7 @@
 :l2: {nbsp}{nbsp}
 :l3: {nbsp}{nbsp}{nbsp}{nbsp}{nbsp}
 
-The listed features are the headings of the https://docs.asciidoctor.org/asciidoc/latest/[the documentation for Asciidoctor].
+The list of features is taken from the table of contents of https://docs.asciidoctor.org/asciidoc/latest/[the documentation for Asciidoctor].
 
 When a release or pre-release of an official AsciiDoc Specification appears, this page will be adapted to reflect the structure and contents of the standard.
 
