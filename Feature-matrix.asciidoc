@@ -1,0 +1,77 @@
+:toc:
+
+:full: FULL
+:partial: PARTIAL
+:none: NONE
+:dontknow: ??
+:l2: {nbsp}{nbsp}
+:l3: {nbsp}{nbsp}{nbsp}{nbsp}{nbsp}
+
+The listed features are the headings of the https://docs.asciidoctor.org/asciidoc/latest/[the documentation for Asciidoctor].
+
+When a release or pre-release of an official AsciiDoc Specification appears, this page will be adapted to reflect the structure and contents of the standard.
+
+== Blocks
+
+[%header%autowidth, frame=none, grid=none, stripe=odd]
+|===
+| Feature | Support | Notes
+
+s| https://docs.asciidoctor.org/asciidoc/latest/blocks/[Blocks]
+| {partial}
+|
+
+| {l2} https://docs.asciidoctor.org/asciidoc/latest/blocks/build-basic-block/[Basic blocks]
+| {partial}
+| Not all block types are supported, yet.
+
+e| {l3} https://docs.asciidoctor.org/asciidoc/latest/blocks/build-basic-block/#delimited-blocks[Delimited blocks]
+| {partial}
+| Not all block types are supported, yet.
+
+e| {l3} https://docs.asciidoctor.org/asciidoc/latest/blocks/build-basic-block/#build-a-block-using-a-block-style-attribute[Build a block using a block style attribute]
+| {none}
+|
+
+| {l2} https://docs.asciidoctor.org/asciidoc/latest/blocks/add-title/[Add a title to a block]
+| {full}
+|
+
+e| {l3} https://docs.asciidoctor.org/asciidoc/latest/blocks/add-title/#add-a-title-to-a-delimited-block[Add a title to a delimited block]
+| {full}
+|
+
+e| {l3} https://docs.asciidoctor.org/asciidoc/latest/blocks/add-title/#add-a-title-to-a-block-with-attributes[Add a title to a block with attributes]
+| {full}
+|
+
+| {l2} https://docs.asciidoctor.org/asciidoc/latest/blocks/assign-id/[Assign an ID to a block]
+| {full}
+|
+
+| {l2} https://docs.asciidoctor.org/asciidoc/latest/blocks/styles/[Block Style Attribute]
+| {partial}
+|
+
+| {l2} https://docs.asciidoctor.org/asciidoc/latest/blocks/nest/[Nesting blocks]
+| {full}
+|
+
+| {l2} https://docs.asciidoctor.org/asciidoc/latest/blocks/masquerade/[Masquerading blocks]
+| {dontknow}
+|
+
+|===
+
+== Document attributes
+
+[%header%autowidth, frame=none, grid=none, stripe=odd]
+
+|===
+| Feature | Support | Notes
+
+s| https://docs.asciidoctor.org/asciidoc/latest/attributes/document-attributes/[Document attributes]
+| {none}
+|
+
+|===
