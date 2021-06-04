@@ -15,7 +15,7 @@ toc::[]
 
 == Document processing
 
-[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
+[%header, cols="~,~,30%", frame=none, grid=none, stripe=odd]
 |===
 | Feature | Support | Notes
 
@@ -207,7 +207,7 @@ s| https://docs.asciidoctor.org/asciidoc/latest/document/doctypes/[Document type
 
 == Sections
 
-[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
+[%header, cols="~,~,30%", frame=none, grid=none, stripe=odd]
 |===
 | Feature | Support | Notes
 
@@ -302,7 +302,7 @@ e| {l3} https://docs.asciidoctor.org/asciidoc/latest/blocks/preamble-and-lead/#l
 |===
 | Feature | Support | Notes
 
-s| https://docs.asciidoctor.org/asciidoc/latest/blocks/breaks/[breaks]
+s| https://docs.asciidoctor.org/asciidoc/latest/blocks/breaks/[Breaks]
 | {none}
 |
 
