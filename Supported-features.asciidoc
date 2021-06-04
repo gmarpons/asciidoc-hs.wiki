@@ -1,4 +1,4 @@
-:toc:
+:toc: macro
 
 :full: FULL
 :partial: PARTIAL
@@ -11,9 +11,11 @@ The list of features is taken from the table of contents of https://docs.asciido
 
 When a release or pre-release of an official AsciiDoc Specification appears, this page will be adapted to reflect the structure and contents of the standard.
 
+toc::[]
+
 == Document processing
 
-[%header%autowidth, frame=none, grid=none, stripe=odd]
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
 |===
 | Feature | Support | Notes
 
@@ -41,7 +43,7 @@ e| {l3} UTF-16 encoding with BOM
 
 == Blocks
 
-[%header%autowidth, frame=none, grid=none, stripe=odd]
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
 |===
 | Feature | Support | Notes
 
@@ -93,7 +95,7 @@ e| {l3} https://docs.asciidoctor.org/asciidoc/latest/blocks/add-title/#add-a-tit
 
 == Document attributes
 
-[%header%autowidth, frame=none, grid=none, stripe=odd]
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
 |===
 | Feature | Support | Notes
 
@@ -106,7 +108,7 @@ s| https://docs.asciidoctor.org/asciidoc/latest/attributes/document-attributes/[
 
 == Element attributes
 
-[%header%autowidth, frame=none, grid=none, stripe=odd]
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
 |===
 | Feature | Support | Notes
 
@@ -179,7 +181,7 @@ e| {l3} https://docs.asciidoctor.org/asciidoc/latest/attributes/roles/#assign-ro
 
 == Document header
 
-[%header%autowidth, frame=none, grid=none, stripe=odd]
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
 |===
 | Feature | Support | Notes
 
@@ -192,7 +194,7 @@ s| https://docs.asciidoctor.org/asciidoc/latest/document/header/[Document header
 
 == Document types
 
-[%header%autowidth, frame=none, grid=none, stripe=odd]
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
 |===
 | Feature | Support | Notes
 
@@ -205,7 +207,7 @@ s| https://docs.asciidoctor.org/asciidoc/latest/document/doctypes/[Document type
 
 == Sections
 
-[%header%autowidth, frame=none, grid=none, stripe=odd]
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
 |===
 | Feature | Support | Notes
 
@@ -262,7 +264,7 @@ e| {l3} https://docs.asciidoctor.org/asciidoc/latest/sections/numbers/#numlevels
 
 == Paragraphs
 
-[%header%autowidth, frame=none, grid=none, stripe=odd]
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
 |===
 | Feature | Support | Notes
 
@@ -296,7 +298,7 @@ e| {l3} https://docs.asciidoctor.org/asciidoc/latest/blocks/preamble-and-lead/#l
 
 == Breaks
 
-[%header%autowidth, frame=none, grid=none, stripe=odd]
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
 |===
 | Feature | Support | Notes
 
@@ -316,7 +318,7 @@ s| https://docs.asciidoctor.org/asciidoc/latest/blocks/breaks/[breaks]
 
 == Text formatting and punctuation
 
-[%header%autowidth, frame=none, grid=none, stripe=odd]
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
 |===
 | Feature | Support | Notes
 
@@ -383,5 +385,489 @@ e| {l3} https://docs.asciidoctor.org/asciidoc/latest/text/quotation-marks-and-ap
 | {l2} https://docs.asciidoctor.org/asciidoc/latest/text/custom-inline-styles/[Custom inline styles]
 | {full}
 | Styles need to be supported by CSS.
+
+|===
+
+== Lists
+
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
+|===
+| Feature | Support | Notes
+
+s| Lists
+| {partial}
+|
+
+| {l2} https://docs.asciidoctor.org/asciidoc/latest/lists/unordered/[Unordered lists]
+| {partial}
+|
+
+e| {l3} https://docs.asciidoctor.org/asciidoc/latest/lists/unordered/#basic-unordered-list[Basic unordered list]
+| {full}
+|
+
+e| {l3} https://docs.asciidoctor.org/asciidoc/latest/lists/unordered/#nested-unordered-list[Nested unordered list]
+| {full}
+|
+
+e| {l3} https://docs.asciidoctor.org/asciidoc/latest/lists/unordered/#markers[Custom markers]
+| {none}
+|
+
+| {l2} Separating lists
+| {none}
+|
+
+// TODO. Subsections
+| {l2} https://docs.asciidoctor.org/asciidoc/latest/lists/ordered/[Ordered lists]
+| {none}
+|
+
+// TODO. Subsections
+| {l2} https://docs.asciidoctor.org/asciidoc/latest/lists/checklist/[Checklists]
+| {none}
+|
+
+| {l2} https://docs.asciidoctor.org/asciidoc/latest/lists/continuation/[List continuation]
+| {partial}
+|
+
+e| {l3} https://docs.asciidoctor.org/asciidoc/latest/lists/continuation/#indented-lines[Indented lines]
+| {full}
+|
+
+e| {l3} https://docs.asciidoctor.org/asciidoc/latest/lists/continuation/#list-continuation[List continuation syntax (`+`)]
+| {full}
+|
+
+e| {l3} https://docs.asciidoctor.org/asciidoc/latest/lists/continuation/#dropping-the-principal-text[Dropping the principal text]
+| {none}
+| Attribute substitution is not implemented, yet.
+
+e| {l3} https://docs.asciidoctor.org/asciidoc/latest/lists/continuation/#attaching-to-an-ancestor-list[Attaching to an ancestor list]
+| {none}
+|
+
+|===
+
+== Description lists
+
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
+|===
+| Feature | Support | Notes
+
+// TODO. Subsections
+s| https://docs.asciidoctor.org/asciidoc/latest/lists/description/[Description lists]
+| {none}
+|
+
+|===
+
+== Links
+
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
+|===
+| Feature | Support | Notes
+
+// TODO. Subsections
+s| https://docs.asciidoctor.org/asciidoc/latest/macros/links/[Links]
+| {none}
+|
+
+|===
+
+== Cross references
+
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
+|===
+| Feature | Support | Notes
+
+// TODO. Subsections
+s| https://docs.asciidoctor.org/asciidoc/latest/macros/xref/[Cross references]
+| {none}
+|
+
+|===
+
+== Footnotes
+
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
+|===
+| Feature | Support | Notes
+
+// TODO. Subsections
+s| https://docs.asciidoctor.org/asciidoc/latest/macros/footnote/[Footnotes]
+| {none}
+|
+
+|===
+
+== Images
+
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
+|===
+| Feature | Support | Notes
+
+// TODO. Subsections
+s| https://docs.asciidoctor.org/asciidoc/latest/macros/images/[Images]
+| {none}
+|
+
+|===
+
+== Audio and video
+
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
+|===
+| Feature | Support | Notes
+
+// TODO. Subsections
+s| https://docs.asciidoctor.org/asciidoc/latest/macros/audio-and-video/[Audio and video]
+| {none}
+|
+
+|===
+
+== Icons
+
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
+|===
+| Feature | Support | Notes
+
+// TODO. Subsections
+s| https://docs.asciidoctor.org/asciidoc/latest/macros/icons/[Icons]
+| {none}
+|
+
+|===
+
+== Keyboard macro
+
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
+|===
+| Feature | Support | Notes
+
+// TODO. Subsections
+s| https://docs.asciidoctor.org/asciidoc/latest/macros/keyboard-macro/[Keyboard macro]
+| {none}
+|
+
+|===
+
+== Button and menu UI macros
+
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
+|===
+| Feature | Support | Notes
+
+// TODO. Subsections
+s| https://docs.asciidoctor.org/asciidoc/latest/macros/ui-macros/[Button and menu UI macros]
+| {none}
+|
+
+|===
+
+== Admonitions
+
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
+|===
+| Feature | Support | Notes
+
+// TODO. Subsections
+s| https://docs.asciidoctor.org/asciidoc/latest/blocks/admonitions/[Admonitions]
+| {none}
+|
+
+|===
+
+== Sidebars
+
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
+|===
+| Feature | Support | Notes
+
+s| https://docs.asciidoctor.org/asciidoc/latest/blocks/sidebars/[Sidebars]
+| {partial}
+|
+
+| {l2} https://docs.asciidoctor.org/asciidoc/latest/blocks/sidebars/#sidebar-style-syntax[Sidebar style syntax]
+| {none}
+|
+
+| {l2} https://docs.asciidoctor.org/asciidoc/latest/blocks/sidebars/#delimited-sidebar-syntax[Delimited sidebar syntax]
+| {full}
+|
+
+|===
+
+== Example blocks
+
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
+|===
+| Feature | Support | Notes
+
+s| https://docs.asciidoctor.org/asciidoc/latest/blocks/example-blocks/[Example blocks]
+| {partial}
+|
+
+| {l2} https://docs.asciidoctor.org/asciidoc/latest/blocks/example-blocks/#example-style-syntax[Example style syntax]
+| {none}
+|
+
+| {l2} https://docs.asciidoctor.org/asciidoc/latest/blocks/example-blocks/#delimited[Delimited examle syntax]
+| {full}
+|
+
+|===
+
+== Blockquotes
+
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
+|===
+| Feature | Support | Notes
+
+// TODO. Subsections
+s| https://docs.asciidoctor.org/asciidoc/latest/blocks/blockquotes/[Blockquotes]
+| {none}
+|
+
+|===
+
+== Verses
+
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
+|===
+| Feature | Support | Notes
+
+// TODO. Subsections
+s| https://docs.asciidoctor.org/asciidoc/latest/blocks/verses/[Verses]
+| {none}
+|
+
+|===
+
+== Verbatim and source blocks
+
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
+|===
+| Feature | Support | Notes
+
+s| Verbatim and source blocks
+| {none}
+|
+
+// TODO. Subsections
+| {l2} https://docs.asciidoctor.org/asciidoc/latest/verbatim/source-blocks/[Source blocks]
+| {none}
+|
+
+// e| {l3} https://docs.asciidoctor.org/asciidoc/latest/verbatim/source-blocks/#using-include-directives-in-source-blocks[Using include directives in source blocks]
+// | {none}
+// |
+
+// TODO. Subsections
+| {l2} https://docs.asciidoctor.org/asciidoc/latest/verbatim/listing-blocks/[Listing blocks]
+| {none}
+|
+
+// TODO. Subsections
+| {l2} https://docs.asciidoctor.org/asciidoc/latest/verbatim/literal-blocks/[Literal blocks]
+| {none}
+|
+
+// TODO. Subsections
+| {l2} https://docs.asciidoctor.org/asciidoc/latest/verbatim/callouts/[Callouts]
+| {none}
+|
+
+|===
+
+== Tables
+
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
+|===
+| Feature | Support | Notes
+
+// TODO. Subsections
+s| https://docs.asciidoctor.org/asciidoc/latest/tables/build-a-basic-table/[Tables]
+| {none}
+|
+
+|===
+
+== Equations and formulas
+
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
+|===
+| Feature | Support | Notes
+
+// TODO. Subsections
+s| https://docs.asciidoctor.org/asciidoc/latest/stem/stem/[Equations and formulas]
+| {none}
+|
+
+|===
+
+== Counters
+
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
+|===
+| Feature | Support | Notes
+
+// TODO. Subsections
+s| https://docs.asciidoctor.org/asciidoc/latest/attributes/counters/[Counters]
+| {none}
+|
+
+|===
+
+== Open blocks
+
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
+|===
+| Feature | Support | Notes
+
+// TODO. Subsections
+s| https://docs.asciidoctor.org/asciidoc/latest/blocks/open-blocks/[Open blocks]
+| {none}
+|
+
+|===
+
+== Comments
+
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
+|===
+| Feature | Support | Notes
+
+s| https://docs.asciidoctor.org/asciidoc/latest/comments/[Comments]
+| {full}
+|
+
+| {l2} https://docs.asciidoctor.org/asciidoc/latest/comments/#comment-lines[Comment lines]
+| {full}
+|
+
+| {l2} https://docs.asciidoctor.org/asciidoc/latest/comments/#comment-blocks[Comment blocks]
+| {full}
+|
+
+|===
+
+== Automatic table of contents
+
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
+|===
+| Feature | Support | Notes
+
+// TODO. Subsections
+s| https://docs.asciidoctor.org/asciidoc/latest/toc/[Automatic table of contents]
+| {none}
+|
+
+|===
+
+== Includes
+
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
+|===
+| Feature | Support | Notes
+
+// TODO. Subsections
+s| https://docs.asciidoctor.org/asciidoc/latest/directives/include/[Includes]
+| {none}
+|
+
+|===
+
+== Conditionals
+
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
+|===
+| Feature | Support | Notes
+
+// TODO. Subsections
+s| https://docs.asciidoctor.org/asciidoc/latest/directives/conditionals/[Conditionals]
+| {none}
+|
+
+|===
+
+== Substitutions
+
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
+|===
+| Feature | Support | Notes
+
+s| https://docs.asciidoctor.org/asciidoc/latest/subs/substitutions/[Substitutions]
+| {partial}
+|
+
+// TODO. Subsections
+| {l2} https://docs.asciidoctor.org/asciidoc/latest/subs/special-characters/[Special characters]
+| {none}
+|
+
+// TODO. Subsections
+| {l2} https://docs.asciidoctor.org/asciidoc/latest/subs/quotes/[Quotes]
+| {partial}
+|
+
+// TODO. Subsections
+| {l2} https://docs.asciidoctor.org/asciidoc/latest/subs/attributes/[Attribute references]
+| {none}
+|
+
+// TODO. Subsections
+| {l2} https://docs.asciidoctor.org/asciidoc/latest/subs/replacements/[Character replacements]
+| {none}
+|
+
+// TODO. Subsections
+| {l2} https://docs.asciidoctor.org/asciidoc/latest/subs/macros/[Macros]
+| {none}
+|
+
+// TODO. Subsections
+| {l2} https://docs.asciidoctor.org/asciidoc/latest/subs/post-replacements/[Post replacements]
+| {none}
+|
+
+// TODO. Subsections
+| {l2} https://docs.asciidoctor.org/asciidoc/latest/subs/apply-subs-to-blocks/[Customize the substitutions applied to blocks]
+| {none}
+|
+
+// TODO. Subsections
+| {l2} https://docs.asciidoctor.org/asciidoc/latest/subs/apply-subs-to-text/[Customize the substitutions applied to text]
+| {none}
+|
+
+// TODO. Subsections
+| {l2} https://docs.asciidoctor.org/asciidoc/latest/subs/prevent/[Escape and prevent substitutions]
+| {none}
+|
+
+|===
+
+== Passthroughs
+
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
+|===
+| Feature | Support | Notes
+
+s| Passthroughs
+| {none}
+|
+
+// TODO. Subsections
+| {l2} https://docs.asciidoctor.org/asciidoc/latest/pass/pass-macro/[Inline passthroughs]
+| {none}
+|
+
+// TODO. Subsections
+| {l2} https://docs.asciidoctor.org/asciidoc/latest/pass/pass-block/[Passthrough blocks]
+| {none}
+|
 
 |===
