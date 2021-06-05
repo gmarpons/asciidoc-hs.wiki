@@ -15,7 +15,7 @@ toc::[]
 
 == Document processing
 
-[%header, cols="~,~,30%", frame=none, grid=none, stripe=odd]
+[%header, cols="~,~,35", frame=none, grid=none, stripe=odd]
 |===
 | Feature | Support | Notes
 
@@ -76,8 +76,8 @@ e| {l3} https://docs.asciidoctor.org/asciidoc/latest/blocks/add-title/#add-a-tit
 |
 
 | {l2} https://docs.asciidoctor.org/asciidoc/latest/blocks/assign-id/[Assign an ID to a block]
-| {full}
-|
+| {partial}
+| No https://github.com/gmarpons/asciidoc-hs/issues/23[repeated ID checking], yet.
 
 | {l2} https://docs.asciidoctor.org/asciidoc/latest/blocks/styles/[Block Style Attribute]
 | {partial}
@@ -138,7 +138,7 @@ e| {l3} https://docs.asciidoctor.org/asciidoc/latest/attributes/positional-and-n
 
 | {l2} https://docs.asciidoctor.org/asciidoc/latest/attributes/ids/[ID attribute]
 | {partial}
-|
+| No https://github.com/gmarpons/asciidoc-hs/issues/23[repeated ID checking], yet.
 
 e| {l3} https://docs.asciidoctor.org/asciidoc/latest/attributes/ids/#block-assignment[Block assignment]
 | {full}
@@ -207,7 +207,7 @@ s| https://docs.asciidoctor.org/asciidoc/latest/document/doctypes/[Document type
 
 == Sections
 
-[%header, cols="~,~,30%", frame=none, grid=none, stripe=odd]
+[%header, cols="50%,~,~", frame=none, grid=none, stripe=odd]
 |===
 | Feature | Support | Notes
 
@@ -217,7 +217,7 @@ s| Sections
 
 | {l2} https://docs.asciidoctor.org/asciidoc/latest/sections/titles-and-levels/[Section titles and levels]
 | {partial}
-|
+| Section scope and nesting https://github.com/gmarpons/asciidoc-hs/issues/25[not computed], yet.
 
 e| {l3} Markdown syntax (`#`)
 | {none}
