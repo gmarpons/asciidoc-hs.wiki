@@ -352,11 +352,12 @@ e| {l3} https://docs.asciidoctor.org/asciidoc/latest/text/italic/#mixing-italic-
 
 | {l2} https://docs.asciidoctor.org/asciidoc/latest/text/monospace/[Monospace]
 | {partial}
-|
+| Support for HTML output through class `.monospace`.
+Pandoc does not support nested formatting inside `<code>` elements.
 
 e| {l3} https://docs.asciidoctor.org/asciidoc/latest/text/monospace/#mixed-formatting[Mixed formatting]
-| {full}
-| No need of a specific order.
+| {partial}
+| No need of a specific order if output is HTML.
 
 e| {l3} https://docs.asciidoctor.org/asciidoc/latest/text/monospace/#literal-monospace[Literal monospace]
 | {none}
